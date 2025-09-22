@@ -1,0 +1,5 @@
+employee_id,name,email,department,status
+101,John Doe,john@example.com,Engineering,Active
+102,Jane Smith,jane@example.com,Finance,Active
+103,Bob Lee,bob@example.com,HR,Resigned
+104,Alice Wong,alice@example.com,Engineering,Active
